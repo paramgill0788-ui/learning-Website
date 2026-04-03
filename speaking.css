@@ -1,0 +1,232 @@
+.sub-hero{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:80px 60px;
+    color:white;
+}
+
+.sub-hero img{
+    width:420px;
+    border-radius:20px;
+}
+
+/* TIMELINE */
+.timeline{
+    margin-top:40px;
+    display:flex;
+    flex-direction:column;
+    gap:25px;
+}
+
+.timeline-box{
+    background: rgba(255,255,255,0.15);
+    padding:25px;
+    border-radius:15px;
+    backdrop-filter: blur(10px);
+    transition:0.3s;
+}
+
+.timeline-box:hover{
+    transform:translateX(10px);
+}
+
+/* SPLIT */
+.split{
+    display:flex;
+    align-items:center;
+    gap:40px;
+    margin-top:40px;
+}
+
+.split img{
+    width:400px;
+    border-radius:20px;
+}
+
+/* SECTION */
+.section{
+    padding:70px 60px;
+    text-align:center;
+}
+
+.section h2{
+    margin-bottom:15px;
+}
+
+.section p{
+    max-width:750px;
+    margin:auto;
+    line-height:1.8;
+}
+
+/* WHITE SECTION */
+.white{
+    background:white;
+    color:#333;
+    border-radius:40px 40px 0 0;
+}
+
+/* MOBILE */
+@media(max-width:768px){
+    .sub-hero, .split{
+        flex-direction:column;
+        text-align:center;
+        padding:50px 20px;
+    }
+}
+
+/*----------------responsive-------------*/
+/* ================= GLOBAL FIX ================= */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* ================= NAV ================= */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 60px;
+}
+
+nav ul {
+    display: flex;
+    gap: 25px;
+    list-style: none;
+}
+
+/* ================= HERO ================= */
+.sub-hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 80px 60px;
+    gap: 40px;
+}
+
+.sub-hero img {
+    width: 420px;
+    border-radius: 20px;
+}
+
+/* ================= SECTION ================= */
+.section {
+    padding: 70px 60px;
+    text-align: center;
+}
+
+/* ================= TIMELINE ================= */
+.timeline {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* ================= SPLIT ================= */
+.split {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.split img {
+    width: 400px;
+    border-radius: 20px;
+}
+
+/* ================= CARDS (IMAGE ROW) ================= */
+.cards {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+/* ================= TABLET ================= */
+@media (max-width: 1024px) {
+
+    .sub-hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 60px 30px;
+    }
+
+    .split {
+        flex-direction: column;
+        text-align: center;
+    }
+
+}
+
+/* ================= MOBILE ================= */
+@media (max-width: 768px) {
+
+    nav {
+        flex-direction: column;
+        padding: 15px 20px;
+        text-align: center;
+    }
+
+    nav ul {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .sub-hero {
+        padding: 50px 20px;
+    }
+
+    .sub-hero h1 {
+        font-size: 28px;
+    }
+
+    .sub-hero p {
+        font-size: 14px;
+    }
+
+    .section {
+        padding: 50px 20px;
+    }
+
+    .section h2 {
+        font-size: 24px;
+    }
+
+    .section p {
+        font-size: 14px;
+    }
+
+    .timeline-box {
+        padding: 20px;
+        font-size: 14px;
+    }
+
+    .split {
+        padding: 40px 20px;
+    }
+
+    .cards img {
+        width: 90%;
+    }
+
+}
+
+/* ================= SMALL MOBILE ================= */
+@media (max-width: 480px) {
+
+    nav h1 {
+        font-size: 18px;
+    }
+
+    .sub-hero h1 {
+        font-size: 24px;
+    }
+
+    .section h2 {
+        font-size: 20px;
+    }
+
+}

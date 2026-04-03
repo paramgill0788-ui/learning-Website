@@ -1,0 +1,315 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+    
+}
+
+body{
+    background: linear-gradient(135deg, #667eea, #ff758c, #ffb347);
+    background-size: 300% 300%;
+    animation: gradientMove 10s ease infinite;
+    color:#fff;
+}
+/* .navbar a{
+    text-decoration: none;
+    color: #333;
+    transition: 0.3s;
+}
+
+.navbar a:hover{
+    color: #ff6b81;
+} */
+/* .navbar a{
+    text-decoration: none !important;
+} */
+/* NAVBAR */
+/* REMOVE ALL LINK UNDERLINES */
+a{
+    text-decoration: none !important;
+    color: #fff;
+}
+
+/* NAVBAR LINKS */
+.navbar a{
+    text-decoration: none !important;
+    color: #fff;
+}
+nav{
+    display:flex;
+    justify-content:space-between;
+    padding:20px 60px;
+}
+
+nav h1{
+    font-weight:600;
+    letter-spacing:1px;
+}
+
+nav ul{
+    display:flex;
+    gap:25px;
+    list-style:none;
+}
+
+nav ul li{
+    cursor:pointer;
+    transition:0.3s;
+}
+
+nav ul li:hover{
+    color:#ffe066;
+    transform:scale(1.1);
+}
+
+/* HERO */
+.hero{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:80px 60px;
+}
+
+.hero-text{
+    max-width:520px;
+    animation:fadeIn 1s ease;
+}
+
+.hero-text h2{
+    font-size:48px;
+    margin-bottom:20px;
+}
+
+.hero-text p{
+    line-height:1.8;
+    margin-bottom:20px;
+}
+
+.hero-text button{
+    padding:12px 30px;
+    border:none;
+    border-radius:30px;
+    background:#fff;
+    color:#ff4b7d;
+    font-weight:600;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.hero-text button:hover{
+    transform:scale(1.1);
+    box-shadow:0 0 20px rgba(255,255,255,0.8);
+}
+
+.hero img{
+    width:420px;
+    border-radius:20px;
+    transition:0.4s;
+}
+
+.hero img:hover{
+    transform:scale(1.05) rotate(1deg);
+}
+
+/* GLASS CARDS */
+.section{
+    padding:70px 60px;
+    text-align:center;
+}
+
+.section h3{
+    font-size:32px;
+    margin-bottom:15px;
+}
+
+.section p{
+    max-width:750px;
+    margin:auto;
+    line-height:1.8;
+}
+
+/* CARDS */
+.cards{
+    display:flex;
+    gap:25px;
+    justify-content:center;
+    margin-top:40px;
+    flex-wrap:wrap;
+}
+
+.card{
+    background: rgba(255,255,255,0.15);
+    padding:30px;
+    width:270px;
+    border-radius:20px;
+    backdrop-filter: blur(10px);
+    transition:0.4s;
+}
+
+.card:hover{
+    transform:translateY(-15px) scale(1.05);
+    background: rgba(255,255,255,0.25);
+    box-shadow:0 10px 30px rgba(0,0,0,0.2);
+}
+
+.card h4{
+    margin-bottom:10px;
+}
+
+/* SPLIT SECTION */
+.split{
+    display:flex;
+    align-items:center;
+    gap:40px;
+    padding:70px 60px;
+}
+
+.split img{
+    width:420px;
+    border-radius:20px;
+    transition:0.4s;
+}
+
+.split img:hover{
+    transform:scale(1.08);
+}
+
+.split-text{
+    max-width:500px;
+}
+
+.split-text h3{
+    margin-bottom:15px;
+}
+
+/* FOOTER */
+footer{
+    text-align:center;
+    padding:20px;
+    margin-top:30px;
+}
+
+/* ANIMATIONS */
+@keyframes fadeIn{
+    from{opacity:0; transform:translateY(20px);}
+    to{opacity:1; transform:translateY(0);}
+}
+
+@keyframes gradientMove{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+/*----------------Responsive design ------------------*/
+
+/* GLOBAL */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* NAVBAR */
+nav {
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+nav ul {
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+/* HERO */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 80px 60px;
+    gap: 40px;
+}
+
+/* SPLIT */
+.split {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+/* ---------------- MOBILE ---------------- */
+@media (max-width: 1024px) {
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 60px 30px;
+    }
+
+    .split {
+        flex-direction: column;
+        text-align: center;
+    }
+
+}
+
+/* ---------------- SMALL DEVICES ---------------- */
+@media (max-width: 768px) {
+
+    nav {
+        padding: 15px 20px;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    nav ul {
+        justify-content: center;
+    }
+
+    .hero {
+        padding: 50px 20px;
+    }
+
+    .hero-text h2 {
+        font-size: 32px;
+    }
+
+    .hero-text p {
+        font-size: 14px;
+    }
+
+    .section {
+        padding: 50px 20px;
+    }
+
+    .cards {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .card {
+        width: 90%;
+    }
+
+    .split {
+        padding: 40px 20px;
+    }
+
+}
+
+/* ---------------- EXTRA SMALL ---------------- */
+@media (max-width: 480px) {
+
+    .hero-text h2 {
+        font-size: 26px;
+    }
+
+    .hero-text p {
+        font-size: 13px;
+    }
+
+    nav h1 {
+        font-size: 18px;
+    }
+
+}
